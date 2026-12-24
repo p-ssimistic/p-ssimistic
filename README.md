@@ -9,5 +9,5 @@ perma iwc ,, mentally unstable
 
 c+h encouraged ,, w2i
 
-[atabook](https://smajor.atabook.org) - [rentry](https://rentry.co/meraki)
+[atabook](https://smajor.atabook.org) - [rentry](https://fluffle.cc/flowerhusbands)
 </h5>
